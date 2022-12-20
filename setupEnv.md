@@ -1,4 +1,4 @@
-# setupEnv
+## Description
 setupEnv - light and crossplatform tool for setting envinronment.
 
 ## How to run

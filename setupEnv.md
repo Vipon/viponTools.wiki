@@ -42,6 +42,45 @@ libs:
     - myLib1
 ```
 
+### Example: adding version, install directory and dependencies for myLib1:
+```
+tools:
+    - myTool0:
+        myTool1
+    - myTool1:
+        - myLib0
+        - myLib1
+
+libs:
+    - myLib0
+    - myLib1:
+        ver: 1.0
+        dir: ./../
+        deps:
+            myLib0
+```
+
+Every instance can have none, one, two or all of _ver_, _dir_, _deps_ parameters. Also every of them can be specified for a different operation systems by _linux_, _mac_ or _win_ param.
+
+### Example: specify different install directory for myLib1 depends on OS:
+```
+tools:
+    - myTool0:
+        myTool1
+    - myTool1:
+        - myLib0
+        - myLib1
+
+libs:
+    - myLib0
+    - myLib1:
+        ver: 1.0
+        dir: 
+            linux: ./../
+        deps:
+            myLib0
+```
+
 ## Add new installation scripts for setup
 setupEnv contains some scripts for crossplatform installation different tools and libs, whey can be found in corresponding directories.
 

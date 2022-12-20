@@ -60,7 +60,9 @@ libs:
             myLib0
 ```
 
-Every instance can have none, one, two or all of _ver_, _dir_, _deps_ parameters. Also every of them can be specified for a different operation systems by _linux_, _mac_ or _win_ param.
+Every instance can have none, one, two or all of _ver_, _dir_, _deps_ parameters. Directories can be in different kid. First of all it can be an absolute path. Secondly, directory can be write as a relative path. In this case __ROOT__ of path is a directory contains main __deps.txt__ file.
+
+Also every of them can be specified for a different operation systems by _linux_, _mac_ or _win_ param.
 
 ### Example: specify different install directory for myLib1 depends on OS:
 ```
@@ -76,7 +78,8 @@ libs:
     - myLib1:
         ver: 1.0
         dir: 
-            linux: ./../
+            linux: ~/.local/
+            win: C:\
         deps:
             myLib0
 ```

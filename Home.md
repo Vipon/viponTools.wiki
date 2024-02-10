@@ -3,6 +3,7 @@ If you want to contribute or use tools, libs, you are welcome!
 
 ## Contacts
 email: valerakonychev@gmail.com
+telegram: https://t.me/+MDxBe-d77OtmZTZi
 
 ## Main contribution rules
 All patches should go through the pull request and all checks in Github Actions.
